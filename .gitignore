@@ -1,0 +1,37 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build output
+[Bb]in/
+[Oo]bj/
+Debug/
+Release/
+x64/
+x86/
+[Aa][Rr][Mm]/
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+
+# ClickOnce generated files
+Publish/
+*.application
+*.deploy
+*.manifest
+
+# Signing and secrets
+*.pfx
+*.p12
+*.snk
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
