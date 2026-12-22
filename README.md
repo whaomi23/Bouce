@@ -17,6 +17,24 @@
 - Pantalla de Game Over al agotar la puntuación.
 - Animaciones, efectos visuales y sonidos integrados.
 
+## Personajes y elementos
+
+| Elemento | Vista previa |
+|---|---|
+| Personaje rojo | <img src="Bouce/Resources/Pelota_Roja.png" width="110" alt="Personaje rojo"> |
+| Bola azul | <img src="Bouce/Resources/Blue_Ball-removebg-preview.png" width="110" alt="Bola azul"> |
+| Bola verde | <img src="Bouce/Resources/Green_Ball-removebg-preview.png" width="110" alt="Bola verde"> |
+| Enemigo negro | <img src="Bouce/Resources/Black_Enemigo.png" width="110" alt="Enemigo negro"> |
+| Reina | <img src="Bouce/Resources/Reyna.png" width="110" alt="Reina"> |
+| Reyna derrotada | <img src="Bouce/Resources/Enemigo_Muerto.png" width="110" alt="Reyna derrotada"> |
+| Bola de fuego azul | <img src="Bouce/Resources/Bola_EneAzul.png" width="110" alt="Bola de fuego azul"> |
+| Bola de llamas | <img src="Bouce/Resources/bola_fuego.png" width="110" alt="Bola de llamas"> |
+| Bola de energía | <img src="Bouce/Resources/Energia%20bola.png" width="110" alt="Bola de energía"> |
+| Castillo | <img src="Bouce/Resources/Castillo-removebg-preview.png" width="110" alt="Castillo"> |
+| Barreras | <img src="Bouce/Resources/Barreras.png" width="110" alt="Barreras"> |
+| Pinchos | <img src="Bouce/Resources/Pinchoss.png" width="110" alt="Pinchos"> |
+| Bloque | <img src="Bouce/Resources/Bloque.png" width="110" alt="Bloque"> |
+
 ## Jugabilidad
 
 | Acción | Control |
