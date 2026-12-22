@@ -19,21 +19,74 @@
 
 ## Personajes y elementos
 
-| Elemento | Vista previa |
-|---|---|
-| Personaje rojo | <img src="Bouce/Resources/Pelota_Roja.png" width="110" alt="Personaje rojo"> |
-| Bola azul | <img src="Bouce/Resources/Blue_Ball-removebg-preview.png" width="110" alt="Bola azul"> |
-| Bola verde | <img src="Bouce/Resources/Green_Ball-removebg-preview.png" width="110" alt="Bola verde"> |
-| Enemigo negro | <img src="Bouce/Resources/Black_Enemigo.png" width="110" alt="Enemigo negro"> |
-| Reina | <img src="Bouce/Resources/Reyna.png" width="110" alt="Reina"> |
-| Reyna derrotada | <img src="Bouce/Resources/Enemigo_Muerto.png" width="110" alt="Reyna derrotada"> |
-| Bola de fuego azul | <img src="Bouce/Resources/Bola_EneAzul.png" width="110" alt="Bola de fuego azul"> |
-| Bola de llamas | <img src="Bouce/Resources/bola_fuego.png" width="110" alt="Bola de llamas"> |
-| Bola de energía | <img src="Bouce/Resources/Energia%20bola.png" width="110" alt="Bola de energía"> |
-| Castillo | <img src="Bouce/Resources/Castillo-removebg-preview.png" width="110" alt="Castillo"> |
-| Barreras | <img src="Bouce/Resources/Barreras.png" width="110" alt="Barreras"> |
-| Pinchos | <img src="Bouce/Resources/Pinchoss.png" width="110" alt="Pinchos"> |
-| Bloque | <img src="Bouce/Resources/Bloque.png" width="110" alt="Bloque"> |
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="180">
+      <img src="Bouce/Resources/Pelota_Roja.png" width="110" alt="Personaje rojo"><br>
+      <b>Personaje rojo</b>
+    </td>
+    <td align="center" width="180">
+      <img src="Bouce/Resources/Blue_Ball-removebg-preview.png" width="110" alt="Bola azul"><br>
+      <b>Bola azul</b>
+    </td>
+    <td align="center" width="180">
+      <img src="Bouce/Resources/Green_Ball-removebg-preview.png" width="110" alt="Bola verde"><br>
+      <b>Bola verde</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="180">
+      <img src="Bouce/Resources/Black_Enemigo.png" width="110" alt="Enemigo negro"><br>
+      <b>Enemigo negro</b>
+    </td>
+    <td align="center" width="180">
+      <img src="Bouce/Resources/Reyna.png" width="110" alt="Reina"><br>
+      <b>Reina</b>
+    </td>
+    <td align="center" width="180">
+      <img src="Bouce/Resources/Enemigo_Muerto.png" width="110" alt="Reyna derrotada"><br>
+      <b>Reyna derrotada</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="180">
+      <img src="Bouce/Resources/Bola_EneAzul.png" width="110" alt="Bola de fuego azul"><br>
+      <b>Bola de fuego azul</b>
+    </td>
+    <td align="center" width="180">
+      <img src="Bouce/Resources/bola_fuego.png" width="110" alt="Bola de llamas"><br>
+      <b>Bola de llamas</b>
+    </td>
+    <td align="center" width="180">
+      <img src="Bouce/Resources/Energia%20bola.png" width="110" alt="Bola de energía"><br>
+      <b>Bola de energía</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="180">
+      <img src="Bouce/Resources/Castillo-removebg-preview.png" width="110" alt="Castillo"><br>
+      <b>Castillo</b>
+    </td>
+    <td align="center" width="180">
+      <img src="Bouce/Resources/Barreras.png" width="110" alt="Barreras"><br>
+      <b>Barreras</b>
+    </td>
+    <td align="center" width="180">
+      <img src="Bouce/Resources/Pinchoss.png" width="110" alt="Pinchos"><br>
+      <b>Pinchos</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="180">
+      <img src="Bouce/Resources/Bloque.png" width="110" alt="Bloque"><br>
+      <b>Bloque</b>
+    </td>
+  </tr>
+</table>
+
+</div>
 
 ## Jugabilidad
 
